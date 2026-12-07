@@ -14,7 +14,7 @@
 		"format": "prettier --write ."
 	},
 	"dependencies": {
-		"resend": "^6.39.0"
+		"resend": "^6.41.0"
 	},
 	"devDependencies": {
 		"@sveltejs/adapter-auto": "^9.0.0",
