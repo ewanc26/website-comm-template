@@ -1,10 +1,10 @@
-// ─── SvelteKit config ────────────────────────────────────
+// SvelteKit config
 // Uses adapter-auto by default (works on Vercel, Netlify,
 // Cloudflare Pages, etc.). Swap to adapter-node or
 // adapter-static when deploying to a specific target.
 import adapter from '@sveltejs/adapter-auto';
 
-// ─── Vite config ─────────────────────────────────────────
+// Vite config
 // Tailwind CSS v4 (the @tailwindcss/vite plugin) and
 // SvelteKit are the two build plugins. Order matters:
 // tailwindcss runs first so SvelteKit can consume its output.

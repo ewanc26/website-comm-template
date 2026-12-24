@@ -1,4 +1,4 @@
-// ─── Route: contact form action ───────────────────────────
+// Route: contact form action
 // Server-side handler for the /contact page. Validates input,
 // rate-limits by IP, sends the email, and returns structured
 // error responses that the client-side form uses for inline
@@ -64,7 +64,6 @@ export const actions: Actions = {
 		const email = normaliseLine((data.get('email') ?? '').toString());
 		const message = (data.get('message') ?? '').toString().replace(/\r\n?/g, '\n').trim();
 
-		// --- Validation ---
 		const errors: Record<string, string> = {};
 
 		if (!name) errors.name = 'Please enter your name.';
@@ -82,7 +81,6 @@ export const actions: Actions = {
 			return fail(422, { errors, values: { name, email, message } });
 		}
 
-		// --- Rate limit ---
 		const ip = getClientAddress();
 		if (isRateLimited(ip)) {
 			return fail(429, {
@@ -91,7 +89,6 @@ export const actions: Actions = {
 			});
 		}
 
-		// --- Send ---
 		try {
 			await sendContactEmail({ name, email, message });
 		} catch (err) {

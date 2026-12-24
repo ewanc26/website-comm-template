@@ -1,4 +1,4 @@
-// ─── Route: /robots.txt ───────────────────────────────────
+// Route: /robots.txt
 // Served from a route rather than static/ so the Sitemap line
 // can carry the absolute URL of whatever domain the commission
 // is deployed to, instead of a hardcoded one.

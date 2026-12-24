@@ -1,4 +1,4 @@
-// ─── Module: siteUrl ──────────────────────────────────────
+// Module: siteUrl
 // Resolves the canonical origin for absolute-URL consumers
 // (sitemap.xml, robots.txt). The environment variable wins so
 // a deployment can be moved without editing source, falling
