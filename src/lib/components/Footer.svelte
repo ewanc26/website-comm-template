@@ -1,4 +1,4 @@
-<!-- ─── Component: Footer ───────────────────────────────────
+<!-- Component: Footer
      Site-wide footer — copyright line, CC BY-SA 4.0
      attribution (required by the template licence), and
      social links from site config. Sticky to the bottom of

@@ -1,4 +1,4 @@
-<!-- ─── Component: Nav ──────────────────────────────────────
+<!-- Component: Nav
      Sticky top navigation bar with desktop link row and
      mobile hamburger menu. Active route is highlighted via
      SvelteKit's $page state. Backdrop blur applied on scroll
