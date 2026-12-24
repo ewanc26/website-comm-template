@@ -1,4 +1,4 @@
-<!-- ─── Route: /contact ─────────────────────────────────────
+<!-- Route: /contact
      Progressive-enhancement contact form. Uses SvelteKit's
      use:enhance to submit without a full page reload.
      Server errors (validation, rate-limit, send failure) are

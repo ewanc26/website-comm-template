@@ -1,4 +1,4 @@
-<!-- ─── Route: /about ──────────────────────────────────────
+<!-- Route: /about
      Static about page. Content is placeholder text that the
      commissioner fills in. Uses the @tailwindcss/typography
      prose class for automatic content formatting — headings,

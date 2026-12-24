@@ -1,4 +1,4 @@
-<!-- ─── Route: / (Homepage) ────────────────────────────────
+<!-- Route: / (Homepage)
      Hero section with site tagline, CTA buttons, and a
      feature-highlight grid below. The tagline and feature
      text come from config.ts; the grid is a placeholder

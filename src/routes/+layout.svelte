@@ -1,4 +1,4 @@
-<!-- ─── Root Layout ─────────────────────────────────────────
+<!-- Root Layout
      Wraps every page with Nav (top), Footer (bottom), and
      the global CSS entry point. The min-h-screen + flex
      layout keeps the footer pinned to the bottom even on
