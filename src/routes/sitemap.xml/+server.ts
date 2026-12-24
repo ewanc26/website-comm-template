@@ -1,4 +1,4 @@
-// ─── Route: /sitemap.xml ──────────────────────────────────
+// Route: /sitemap.xml
 // robots.txt advertises this file, so it has to exist. The page
 // set is small and fixed, so it is derived from navLinks rather
 // than crawled; adding a page to the nav adds it to the sitemap.

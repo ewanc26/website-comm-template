@@ -1,4 +1,4 @@
-// ─── Module: contact email sender ─────────────────────────
+// Module: contact email sender
 // Encapsulates the email-provider integration behind a single
 // function. To swap providers, replace the Resend block below;
 // the calling code (contact form action) never needs changing.
@@ -78,7 +78,7 @@ export async function sendContactEmail(payload: ContactPayload): Promise<void> {
 	const subject = `New message from ${safeName} via ${sanitiseHeaderValue(site.name)}`;
 	const text = `Name:    ${safeName}\nEmail:   ${safeEmail}\n\n${payload.message}`;
 
-	// --- Resend (default) ---
+	// Resend (default)
 	// Replace this block to use a different provider.
 	const send = new Resend(apiKey).emails.send({
 		from,

@@ -1,4 +1,4 @@
-// ─── Module: site.config ──────────────────────────────────
+// Module: site.config
 // Central configuration object — edit this file for every
 // commission. Feeds the nav header, homepage hero, footer
 // copyright, social links, and contact-form envelope.

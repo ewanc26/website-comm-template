@@ -1,5 +1,5 @@
 {
-  # ─── Nix flake: dev shell for local development ──────────
+  # Nix flake: dev shell for local development
   # Provides Node.js 22 and pnpm with the correct version.
   # Also configures nixfmt as the project formatter.
   description = "website-comm-template — SvelteKit community template";
